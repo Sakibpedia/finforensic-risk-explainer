@@ -1,0 +1,33 @@
+{
+  "summary": "0 flagged",
+  "items": [
+    {
+      "index": 0,
+      "score": 0.4,
+      "reasons": [
+        "amount contributes 0.40"
+      ],
+      "flagged": false
+    },
+    {
+      "index": 1,
+      "score": 0.0,
+      "reasons": [],
+      "flagged": false
+    },
+    {
+      "index": 2,
+      "score": 0.4,
+      "reasons": [
+        "amount contributes 0.40"
+      ],
+      "flagged": false
+    },
+    {
+      "index": 3,
+      "score": 0.0,
+      "reasons": [],
+      "flagged": false
+    }
+  ]
+}
